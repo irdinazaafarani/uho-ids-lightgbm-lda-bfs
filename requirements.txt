@@ -1,0 +1,7 @@
+streamlit
+scikit-learn
+lightgbm
+networkx
+matplotlib
+pandas
+numpy
